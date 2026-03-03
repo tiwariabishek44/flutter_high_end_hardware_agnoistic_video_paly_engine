@@ -1,0 +1,70 @@
+"filename", "language", "Dart", "comment", "blank", "total"
+"/home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/assignment_bus.dart", "Dart", 10, 3, 5, 18
+"/home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/background_engine.dart", "Dart", 347, 17, 51, 415
+"/home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/card_visibility_bus.dart", "Dart", 50, 5, 14, 69
+"/home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_models.dart", "Dart", 65, 4, 12, 81
+"/home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_screen.dart", "Dart", 99, 3, 9, 111
+"/home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/localproxy_disk.dart", "Dart", 643, 18, 77, 738
+"/home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/main.dart", "Dart", 23, 0, 4, 27
+"/home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/post_widget.dart", "Dart", 158, 9, 8, 175
+"/home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/providers.dart", "Dart", 72, 16, 17, 105
+"/home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/proxy_readiness_gate.dart", "Dart", 15, 3, 5, 23
+"/home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/scroll_bus.dart", "Dart", 34, 6, 9, 49
+"/home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/scroll_intent_detector.dart", "Dart", 19, 7, 8, 34
+"/home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/splash_screen.dart", "Dart", 118, 3, 13, 134
+"/home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/telemetry.dart", "Dart", 117, 0, 17, 134
+"/home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/telemetry_dashboard.dart", "Dart", 235, 3, 9, 247
+"/home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/test_feed_data.dart", "Dart", 69, 3, 3, 75
+"/home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/video_card.dart", "Dart", 293, 8, 44, 345
+"/home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/video_detail_overlay.dart", "Dart", 216, 8, 11, 235
+"/home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/video_detail_screen.dart", "Dart", 154, 9, 10, 173
+"/home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/video_overlay.dart", "Dart", 97, 4, 8, 109
+"/home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/video_payload.dart", "Dart", 14, 5, 2, 21
+"/home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/video_pool_manager.dart", "Dart", 187, 8, 42, 237
+"/home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/video_scout.dart", "Dart", 31, 4, 9, 44
+"/home/master-x/Desktop/update/url_video_play/lib/core/config/api_config.dart", "Dart", -10, -4, -6, -20
+"/home/master-x/Desktop/update/url_video_play/lib/core/config/app_config.dart", "Dart", -18, -18, -13, -49
+"/home/master-x/Desktop/update/url_video_play/lib/core/di/providers.dart", "Dart", -17, -5, -5, -27
+"/home/master-x/Desktop/update/url_video_play/lib/core/network/api_client.dart", "Dart", -148, -7, -22, -177
+"/home/master-x/Desktop/update/url_video_play/lib/core/network/api_result.dart", "Dart", -27, -20, -10, -57
+"/home/master-x/Desktop/update/url_video_play/lib/core/performance/frame_budget_monitor.dart", "Dart", -64, -6, -16, -86
+"/home/master-x/Desktop/update/url_video_play/lib/core/performance/memory_pressure_monitor.dart", "Dart", -103, -12, -17, -132
+"/home/master-x/Desktop/update/url_video_play/lib/core/performance/memory_registrar.dart", "Dart", -59, -9, -8, -76
+"/home/master-x/Desktop/update/url_video_play/lib/core/performance/performance_overlay_widget.dart", "Dart", -121, -10, -17, -148
+"/home/master-x/Desktop/update/url_video_play/lib/core/theme/app_theme.dart", "Dart", -80, -10, -12, -102
+"/home/master-x/Desktop/update/url_video_play/lib/core/utils/logger.dart", "Dart", -22, -7, -5, -34
+"/home/master-x/Desktop/update/url_video_play/lib/features/feed/data/datasources/feed_remote_datasource.dart", "Dart", -59, -4, -8, -71
+"/home/master-x/Desktop/update/url_video_play/lib/features/feed/data/models/feed_item_model.dart", "Dart", -116, -8, -12, -136
+"/home/master-x/Desktop/update/url_video_play/lib/features/feed/data/models/feed_item_model.freezed.dart", "Dart", -1776, -44, -80, -1900
+"/home/master-x/Desktop/update/url_video_play/lib/features/feed/data/models/feed_item_model.g.dart", "Dart", -103, -4, -9, -116
+"/home/master-x/Desktop/update/url_video_play/lib/features/feed/data/models/feed_page_model.dart", "Dart", -21, -2, -7, -30
+"/home/master-x/Desktop/update/url_video_play/lib/features/feed/data/models/feed_page_model.freezed.dart", "Dart", -173, -27, -29, -229
+"/home/master-x/Desktop/update/url_video_play/lib/features/feed/data/models/feed_page_model.g.dart", "Dart", -17, -4, -5, -26
+"/home/master-x/Desktop/update/url_video_play/lib/features/feed/data/repositories/feed_providers.dart", "Dart", -18, -3, -5, -26
+"/home/master-x/Desktop/update/url_video_play/lib/features/feed/data/repositories/feed_repository_impl.dart", "Dart", -29, -2, -6, -37
+"/home/master-x/Desktop/update/url_video_play/lib/features/feed/domain/entities/feed_item.dart", "Dart", -123, -10, -15, -148
+"/home/master-x/Desktop/update/url_video_play/lib/features/feed/domain/entities/feed_page.dart", "Dart", -22, -5, -9, -36
+"/home/master-x/Desktop/update/url_video_play/lib/features/feed/domain/repositories/feed_repository.dart", "Dart", -5, -8, -2, -15
+"/home/master-x/Desktop/update/url_video_play/lib/features/feed/domain/usecases/get_feed_page.dart", "Dart", -15, -9, -4, -28
+"/home/master-x/Desktop/update/url_video_play/lib/features/feed/presentation/pages/feed_page.dart", "Dart", -170, -13, -25, -208
+"/home/master-x/Desktop/update/url_video_play/lib/features/feed/presentation/state/feed_notifier.dart", "Dart", -79, -22, -17, -118
+"/home/master-x/Desktop/update/url_video_play/lib/features/feed/presentation/state/feed_state.dart", "Dart", -19, -6, -7, -32
+"/home/master-x/Desktop/update/url_video_play/lib/features/feed/presentation/state/feed_state.freezed.dart", "Dart", -611, -43, -79, -733
+"/home/master-x/Desktop/update/url_video_play/lib/features/feed/presentation/widgets/feed_item_widget.dart", "Dart", -29, -2, -6, -37
+"/home/master-x/Desktop/update/url_video_play/lib/features/feed/presentation/widgets/feed_item_wrapper.dart", "Dart", -55, -16, -16, -87
+"/home/master-x/Desktop/update/url_video_play/lib/features/feed/presentation/widgets/image_post_card.dart", "Dart", -154, -14, -18, -186
+"/home/master-x/Desktop/update/url_video_play/lib/features/feed/presentation/widgets/shimmer_placeholder.dart", "Dart", -106, -2, -14, -122
+"/home/master-x/Desktop/update/url_video_play/lib/features/feed/presentation/widgets/text_post_card.dart", "Dart", -38, -1, -5, -44
+"/home/master-x/Desktop/update/url_video_play/lib/features/feed/presentation/widgets/video_post_card.dart", "Dart", -61, -4, -5, -70
+"/home/master-x/Desktop/update/url_video_play/lib/main.dart", "Dart", -97, -4, -19, -120
+"/home/master-x/Desktop/update/url_video_play/lib/shared/media/cache/image_cache_manager.dart", "Dart", -23, -10, -7, -40
+"/home/master-x/Desktop/update/url_video_play/lib/shared/media/cache/image_preloader.dart", "Dart", -22, -10, -8, -40
+"/home/master-x/Desktop/update/url_video_play/lib/shared/media/video_pool/adaptive_bitrate_strategy.dart", "Dart", -62, -16, -17, -95
+"/home/master-x/Desktop/update/url_video_play/lib/shared/media/video_pool/preload_manager.dart", "Dart", -60, -13, -10, -83
+"/home/master-x/Desktop/update/url_video_play/lib/shared/media/video_pool/smart_video_player.dart", "Dart", -240, -23, -42, -305
+"/home/master-x/Desktop/update/url_video_play/lib/shared/media/video_pool/video_controller_pool.dart", "Dart", -195, -40, -37, -272
+"/home/master-x/Desktop/update/url_video_play/lib/shared/media/video_pool/video_pool_provider.dart", "Dart", -42, -8, -11, -61
+"/home/master-x/Desktop/update/url_video_play/lib/shared/media/visibility/viewport_visibility_tracker.dart", "Dart", -45, -12, -15, -72
+"/home/master-x/Desktop/update/url_video_play/lib/shared/widgets/author_header.dart", "Dart", -102, -2, -12, -116
+"/home/master-x/Desktop/update/url_video_play/lib/shared/widgets/engagement_row.dart", "Dart", -78, -2, -9, -89
+"Total", "-", -2368, -355, -314, -3037

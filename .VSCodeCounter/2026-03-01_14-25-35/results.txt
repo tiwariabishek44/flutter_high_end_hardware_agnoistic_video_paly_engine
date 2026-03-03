@@ -1,0 +1,31 @@
+Date : 2026-03-01 14:25:35
+Directory : /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib
+Total : 7 files,  2468 codes, 166 comments, 328 blanks, all 2962 lines
+
+Languages
++----------+------------+------------+------------+------------+------------+
+| language | files      | code       | comment    | blank      | total      |
++----------+------------+------------+------------+------------+------------+
+| Dart     |          7 |      2,468 |        166 |        328 |      2,962 |
++----------+------------+------------+------------+------------+------------+
+
+Directories
++----------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                                               | files      | code       | comment    | blank      | total      |
++----------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                                                  |          7 |      2,468 |        166 |        328 |      2,962 |
++----------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++----------------------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+
+| filename                                                                                           | language | code       | comment    | blank      | total      |
++----------------------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/appcontainer.dart      | Dart     |          0 |          0 |          1 |          1 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_view_model.dart   | Dart     |        156 |         28 |         41 |        225 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/hls_proxy_service.dart | Dart     |          0 |          0 |          1 |          1 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/interface.dart         | Dart     |          0 |          0 |          1 |          1 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/main.dart              | Dart     |      2,312 |        138 |        282 |      2,732 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/telemetry_event.dart   | Dart     |          0 |          0 |          1 |          1 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/video_pool.dart        | Dart     |          0 |          0 |          1 |          1 |
+| Total                                                                                              |          |      2,468 |        166 |        328 |      2,962 |
++----------------------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+

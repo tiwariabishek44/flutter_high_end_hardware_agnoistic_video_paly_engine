@@ -1,0 +1,80 @@
+Date : 2026-03-02 16:53:12
+Directory : /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib
+Total : 44 files,  1232 codes, 1030 comments, 352 blanks, all 2614 lines
+
+Languages
++----------+------------+------------+------------+------------+------------+
+| language | files      | code       | comment    | blank      | total      |
++----------+------------+------------+------------+------------+------------+
+| Dart     |         43 |        983 |      1,030 |        296 |      2,309 |
+| Markdown |          1 |        249 |          0 |         56 |        305 |
++----------+------------+------------+------------+------------+------------+
+
+Directories
++------------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                                                                         | files      | code       | comment    | blank      | total      |
++------------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                                                                            |         44 |      1,232 |      1,030 |        352 |      2,614 |
+| . (Files)                                                                                                                    |          7 |     -2,454 |       -162 |       -325 |     -2,941 |
+| feed_engine                                                                                                                  |         37 |      3,686 |      1,192 |        677 |      5,555 |
+| feed_engine (Files)                                                                                                          |          2 |        284 |         46 |         65 |        395 |
+| feed_engine/config                                                                                                           |          8 |         73 |        186 |         64 |        323 |
+| feed_engine/core                                                                                                             |          6 |      1,132 |        325 |        207 |      1,664 |
+| feed_engine/data                                                                                                             |          1 |         70 |          6 |          3 |         79 |
+| feed_engine/feed                                                                                                             |          3 |        194 |         93 |         40 |        327 |
+| feed_engine/lifecycle                                                                                                        |          3 |        227 |        114 |         50 |        391 |
+| feed_engine/models                                                                                                           |          3 |         63 |         81 |         32 |        176 |
+| feed_engine/scroll                                                                                                           |          3 |        104 |        109 |         35 |        248 |
+| feed_engine/ui                                                                                                               |          8 |      1,539 |        232 |        181 |      1,952 |
++------------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++------------------------------------------------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+
+| filename                                                                                                                     | language | code       | comment    | blank      | total      |
++------------------------------------------------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/appcontainer.dart                                | Dart     |          0 |          0 |         -1 |         -1 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/ARCHITECTURE.md                      | Markdown |        249 |          0 |         56 |        305 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/config/cache_config.dart             | Dart     |          3 |         17 |          1 |         21 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/config/feed_config.dart              | Dart     |          5 |         18 |          3 |         26 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/config/lifecycle_config.dart         | Dart     |          6 |         25 |          4 |         35 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/config/network_config.dart           | Dart     |          7 |         21 |          5 |         33 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/config/pool_config.dart              | Dart     |          6 |         21 |          4 |         31 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/config/registry_config.dart          | Dart     |          4 |         20 |          2 |         26 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/config/scroll_config.dart            | Dart     |          8 |         18 |          3 |         29 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/config/telemetry_keys.dart           | Dart     |         34 |         46 |         42 |        122 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/core/background_engine.dart          | Dart     |        334 |         63 |         62 |        459 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/core/device_ram_tier.dart            | Dart     |         27 |         25 |          3 |         55 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/core/proxy_isolate.dart              | Dart     |        417 |         85 |         57 |        559 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/core/proxy_readiness_gate.dart       | Dart     |         11 |         19 |          6 |         36 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/core/telemetry.dart                  | Dart     |         88 |         59 |         20 |        167 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/core/video_pool_manager.dart         | Dart     |        255 |         74 |         59 |        388 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/data/test_feed.dart                  | Dart     |         70 |          6 |          3 |         79 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/feed/assignment_bus.dart             | Dart     |         10 |         21 |          4 |         35 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/feed/video_scout.dart                | Dart     |         31 |         25 |         10 |         66 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/feed/windowed_feed_source.dart       | Dart     |        153 |         47 |         26 |        226 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/feed_engine.dart                     | Dart     |         35 |         46 |          9 |         90 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/lifecycle/app_lifecycle_manager.dart | Dart     |         82 |         43 |         18 |        143 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/lifecycle/disk_janitor.dart          | Dart     |         75 |         29 |         16 |        120 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/lifecycle/network_monitor.dart       | Dart     |         70 |         42 |         16 |        128 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/models/feed_post.dart                | Dart     |         30 |         33 |         16 |         79 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/models/manifest_request.dart         | Dart     |         19 |         24 |         10 |         53 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/models/video_payload.dart            | Dart     |         14 |         24 |          6 |         44 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/scroll/card_visibility_bus.dart      | Dart     |         55 |         45 |         17 |        117 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/scroll/scroll_bus.dart               | Dart     |         36 |         31 |         10 |         77 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/scroll/scroll_intent_detector.dart   | Dart     |         13 |         33 |          8 |         54 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/ui/feed_screen.dart                  | Dart     |        225 |         44 |         42 |        311 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/ui/post_widget.dart                  | Dart     |        164 |         23 |         12 |        199 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/ui/splash_screen.dart                | Dart     |         99 |         23 |         18 |        140 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/ui/telemetry_dashboard.dart          | Dart     |        277 |         28 |         16 |        321 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/ui/video_card.dart                   | Dart     |        302 |         58 |         49 |        409 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/ui/video_detail_overlay.dart         | Dart     |        219 |         17 |         19 |        255 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/ui/video_detail_screen.dart          | Dart     |        155 |         21 |         12 |        188 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_engine/ui/video_overlay.dart                | Dart     |         98 |         18 |         13 |        129 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/feed_view_model.dart                             | Dart     |       -156 |        -28 |        -41 |       -225 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/hls_proxy_service.dart                           | Dart     |          0 |          0 |         -1 |         -1 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/interface.dart                                   | Dart     |          0 |          0 |         -1 |         -1 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/main.dart                                        | Dart     |     -2,298 |       -134 |       -279 |     -2,711 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/telemetry_event.dart                             | Dart     |          0 |          0 |         -1 |         -1 |
+| /home/master-x/Desktop/update/app and lib url video play/url_video_play/lib/video_pool.dart                                  | Dart     |          0 |          0 |         -1 |         -1 |
+| Total                                                                                                                        |          |      1,232 |      1,030 |        352 |      2,614 |
++------------------------------------------------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+
